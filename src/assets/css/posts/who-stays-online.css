@@ -1,0 +1,399 @@
+/* Figures for "What Cloud Engineers Learned from Shipbuilders".
+   Loaded only on that article (see `stylesheet` in its front matter).
+   Everything is scoped under .wso so it cannot affect other pages. */
+
+.wso img {
+  max-height: none;
+  width: 100%;
+}
+
+/* Ship cutaway and the magnified bulkhead detail */
+.wso .shipview,
+.wso .shipdetail {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.wso .shipdetail {
+  max-width: 640px;
+  margin: 12px auto 0;
+  border: 1px solid #d3c8b3;
+}
+
+/* Illustrated diagrams */
+.wso .ringart {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #163d43;
+}
+
+.wso .ringart h3 {
+  margin: 0 0 12px;
+  font-size: clamp(19px, 2.4vw, 22px);
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.wso .ringart p,
+.wso .ringart figcaption {
+  text-align: left;
+}
+
+.wso .ringart .scenario {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.wso .rackset {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wso .trace {
+  display: block;
+  width: 85%;
+  max-width: 125px;
+  height: 22px;
+}
+
+/* Two release paths from staging */
+.wso .release-outcomes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 14px;
+}
+
+.wso .release-outcome {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 5;
+  min-width: 0;
+  border: 1px solid #b8c9bf;
+  border-radius: 8px;
+  background: #fffdf6;
+  padding: clamp(12px, 2.2vw, 20px);
+}
+
+.wso .release-outcome h4 {
+  margin: 0 0 14px;
+  font-size: 17px;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.wso .env-pool {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 34%;
+  align-items: center;
+  gap: 7px;
+}
+
+.wso .env-pool b,
+.wso .env-signal {
+  display: block;
+}
+
+.wso .env-signal {
+  font-size: 0.91em;
+  color: #215a42;
+}
+
+.wso .env-signal.failed {
+  color: #922f27;
+}
+
+.wso .env-pool .trace {
+  width: 92px;
+  max-width: 100%;
+  height: 16px;
+  margin-top: 3px;
+  color: #215a42;
+}
+
+.wso .env-pool .failed + .trace {
+  color: #922f27;
+}
+
+.wso .release-decision {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 12px 0;
+  padding: 6px 10px;
+  border-block: 1px solid #bbd1bd;
+  background: #eff5e9;
+  color: #20563a;
+  font-weight: 650;
+  font-size: 0.88em;
+}
+
+.wso .release-decision > span {
+  font-size: 1.45em;
+  line-height: 1;
+}
+
+.wso .release-decision.paused {
+  border-color: #d7beb2;
+  background: #f9eee6;
+  color: #8e352d;
+}
+
+.wso .release-outcome p {
+  margin: 8px 0 0;
+  font-size: 0.88em;
+  color: #425650;
+}
+
+/* Release moving through staging and three deployment rings */
+.wso .rackrow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  line-height: 1.35;
+}
+
+.wso .rackcell {
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #c5d1c6;
+  border-radius: 6px;
+  background: #fffdf5;
+}
+
+.wso .rackhead {
+  min-height: 48px;
+}
+
+.wso .rackcell b,
+.wso .rackcell small,
+.wso .rackcell time {
+  display: block;
+}
+
+.wso .rackcell small {
+  font-size: 13px;
+}
+
+.wso .rackcell time {
+  margin: 5px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.wso .watch {
+  padding: 7px 0;
+  color: #225e44;
+}
+
+.wso .problem {
+  background: #fff1e7;
+  border-color: #ae6959;
+}
+
+.wso .problem .watch,
+.wso .halted {
+  color: #963629;
+}
+
+.wso .ringgate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 5px;
+  border-top: 1px solid #c6cdbc;
+  font-weight: 700;
+  color: #225e44;
+}
+
+.wso .ringgate.halted {
+  color: #963629;
+}
+
+.wso .ringgate span {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.wso .prodtotal {
+  grid-column: 2 / 5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+  color: #24574f;
+}
+
+.wso .prodtotal::before,
+.wso .prodtotal::after {
+  content: "";
+  flex: 1;
+  height: 8px;
+  background: currentColor;
+  clip-path: polygon(0 50%, 7px 0, 7px 35%, 100% 35%, 100% 65%, 7px 65%, 7px 100%);
+}
+
+.wso .prodtotal::after {
+  transform: scaleX(-1);
+}
+
+/* Booking load split across deployment rings */
+.wso .bars {
+  padding: 20px;
+  border: 1px solid #c5d1c6;
+  border-radius: 8px;
+  background: #f9f4e7;
+  font-size: 16px;
+}
+
+.wso .bars b {
+  display: block;
+}
+
+.wso .loadbar {
+  height: 24px;
+  margin: 5px 0 16px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.wso .single {
+  background: #526a70;
+}
+
+.wso .split {
+  display: grid;
+  grid-template-columns: 1fr 14fr 85fr;
+}
+
+.wso .split i + i {
+  border-left: 2px solid #fff;
+}
+
+.wso .split i:nth-child(1),
+.wso .loadkey span:nth-child(1)::before {
+  background: #9ac8e2;
+}
+
+.wso .split i:nth-child(2),
+.wso .loadkey span:nth-child(2)::before {
+  background: #548aac;
+}
+
+.wso .split i:nth-child(3),
+.wso .loadkey span:nth-child(3)::before {
+  background: #254f72;
+}
+
+.wso .loadkey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.wso .loadkey span::before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin-right: 5px;
+}
+
+/* Microsoft guidance box */
+.wso .azure-guides {
+  margin: 2em 0;
+  padding: clamp(18px, 3vw, 26px);
+  background: var(--card);
+  border-left: 5px solid var(--azure);
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 6px 20px rgba(15, 35, 60, 0.08);
+}
+
+.wso .azure-guides h2 {
+  margin: 0 0 0.7em;
+  font-size: 20px;
+}
+
+.wso .azure-guides p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.wso .azure-guides p + p {
+  margin-top: 1em;
+}
+
+.wso .azure-guides a {
+  font-weight: 700;
+}
+
+.wso .wso-contact {
+  margin-top: 1.4em;
+}
+
+.wso .wso-contact .cta {
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+  .wso .release-outcomes {
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+  }
+
+  .wso .release-outcome {
+    display: block;
+    grid-row: auto;
+  }
+
+  .wso .env-pool {
+    grid-template-columns: minmax(0, 1fr) 31%;
+  }
+
+  .wso .env-pool .rackset {
+    max-height: 70px;
+  }
+
+  .wso .rackrow {
+    grid-template-columns: 1fr;
+  }
+
+  .wso .rackcell {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 2px 10px;
+  }
+
+  .wso .rackhead {
+    min-height: 0;
+  }
+
+  .wso .rackset {
+    max-height: 85px;
+  }
+
+  .wso .rackcell time {
+    justify-self: end;
+  }
+
+  .wso .ringgate,
+  .wso .prodtotal {
+    grid-column: 1 / -1;
+  }
+
+  .wso .ringgate span {
+    transform: rotate(90deg);
+  }
+
+  .wso .loadkey {
+    font-size: 14px;
+  }
+}
