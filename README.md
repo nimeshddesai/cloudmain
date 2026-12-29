@@ -72,6 +72,7 @@ Once published, the article appears on `/engineering/`, in the sitemap, and in "
 
 - **Add a page:** create `src/<name>.njk` with `layout`, `title`, `description` and `permalink` front matter. Add it to `nav` or `footerLinks` in `site.json` if it should be linked, and to `pages` in `tests/helpers.js`.
 - **Change the nav or footer:** edit `site.json`.
+- **Change the "Book a call" link or button text:** edit `bookCall` in `site.json`. It points to the co-founder's Microsoft Bookings page and is used on Home, About, Contact and the CTA band.
 - **Change CSS or JS:** bump `assetVersion` in `site.json` so browsers fetch the new files (they're cached for a year).
 - **Per-page options in front matter:** `noindex: true` keeps a page out of search and the sitemap, and `hideCtaBand: true` removes the closing "free assessment" band.
 

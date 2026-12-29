@@ -54,6 +54,18 @@ test('CTA band shows on content pages only', () => {
   ['/contact/', '/contact/thanks/', '/404.html'].forEach((url) => has(`no CTA band on ${url}`, !band(url)));
 });
 
+test('book a call with the co-founder', () => {
+  const href = site.bookCall.url.replace(/&/g, '&amp;');
+  has('Microsoft Bookings URL', site.bookCall.url.startsWith('https://bookings.cloud.microsoft/bookwithme/'));
+  ['/', '/services/', '/how-to-start/', '/about/', '/faq/', '/engineering/', '/contact/'].forEach((url) => {
+    const html = page(url);
+    has(`booking link on ${url}`, html.includes(`href="${href}" target="_blank" rel="noopener"`));
+    has(`booking label on ${url}`, contains(html, site.bookCall.label));
+  });
+  has('booking link on the co-founder card', contains(page('/about/'), 'Book a call with Nimesh'));
+  has('privacy policy covers bookings', contains(page('/privacy/'), 'Microsoft Bookings'));
+});
+
 test('claims and pricing guardrails on every page', () => {
   urls.forEach((url) => {
     const html = page(url);

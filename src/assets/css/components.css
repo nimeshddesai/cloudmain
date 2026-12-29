@@ -69,6 +69,25 @@
   transform: translateY(-1px);
 }
 
+/* Outlined button for use next to .cta-light on the blue CTA panel */
+.cta-outline-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10.5px 16.5px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.cta-outline-light:hover,
+.cta-outline-light:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+}
+
 /* ---------- Hero pieces ---------- */
 .badge {
   display: inline-flex;
@@ -357,6 +376,11 @@
   font-weight: 700;
 }
 
+.step a {
+  color: var(--azure);
+  font-weight: 600;
+}
+
 /* ---------- Team and investor ---------- */
 .person-card {
   background: var(--card);
@@ -395,6 +419,12 @@
   line-height: 1.55;
   font-style: italic;
   text-align: justify;
+}
+
+.person-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .linkedin-link {
@@ -573,6 +603,23 @@
   margin-bottom: 8px;
 }
 
+/* Book a call with the co-founder (Contact page) */
+.book-call {
+  margin: 24px 0;
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.book-call h3 {
+  margin-bottom: 6px;
+}
+
+.book-call p {
+  margin-bottom: 14px;
+}
+
 .contact-email {
   margin-top: 8px !important;
 }
@@ -705,6 +752,13 @@
 .cta-panel p {
   margin: 0 0 18px;
   opacity: 0.92;
+}
+
+.cta-panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 
 /* ---------- Engineering articles ---------- */
