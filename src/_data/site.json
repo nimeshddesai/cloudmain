@@ -4,7 +4,7 @@
   "url": "https://fabriant.com",
   "email": "contact@fabriant.com",
   "copyrightYear": "2026",
-  "assetVersion": "16",
+  "assetVersion": "17",
   "gaMeasurementId": "G-Q11GV5QG9N",
   "microsoftPartnerBadge": "",
   "nav": [
@@ -14,6 +14,10 @@
     { "label": "Engineering", "url": "/engineering/" }
   ],
   "cta": { "label": "Free assessment", "url": "/contact/" },
+  "bookCall": {
+    "label": "Book a call with our co-founder",
+    "url": "https://bookings.cloud.microsoft/bookwithme/user/cb5219b21fb049d6a431ad4d9cbf6fd3@fabriant.com?anonymous&ismsaljsauthenabled&ep=plink"
+  },
   "footerLinks": [
     { "label": "Home", "url": "/" },
     { "label": "Services", "url": "/services/" },
